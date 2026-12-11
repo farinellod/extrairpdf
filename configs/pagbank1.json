@@ -1,0 +1,28 @@
+{
+  "banco": "PagBank",
+  "modelo": "pagbank1",
+  "descricaoModelo": "Extrato Financeiro PagBank (conta de maquininha/vendas) — data e hora juntas na mesma coluna (DD/MM/YYYY HH:MM:SS), coluna extra de Código da transação e de Conta (A receber / Disponível) não utilizadas, descrição que quebra em 2 linhas ABAIXO da linha do valor, linhas de \"SALDO DO DIA\" ignoradas",
+  "imagem": "images/pagbank1.png",
+  "marcadorInicio": "Data Código da transação Descrição Conta Valor(R$)",
+  "linhasIgnorar": [
+    "Data Código da transação Descrição Conta Valor(R$)",
+    "SALDO DO DIA"
+  ],
+  "colDataX": [15, 110],
+  "colDescricaoX": [315, 449],
+  "colValorX": [505, 570],
+  "formatoValor": "sinalOpcional",
+  "moeda": "",
+  "separadorDecimal": ",",
+  "separadorMilhar": ".",
+  "formatoData": "DD/MM/YYYY",
+  "descricaoAbaixo": true,
+  "toleranciaLinha": 3,
+  "colunasEsperadas": [
+    "Data",
+    "Código da transação",
+    "Descrição",
+    "Conta",
+    "Valor(R$)"
+  ]
+}

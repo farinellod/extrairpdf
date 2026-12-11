@@ -131,5 +131,12 @@
     "modelo": "Modelo 1 (extrato PJ, agrupado por dia)",
     "config": "configs/inter1.json",
     "imagem": "images/inter1.png"
+  },
+  {
+    "id": "pagbank1",
+    "banco": "PagBank",
+    "modelo": "Modelo 1 (Extrato Financeiro, conta de vendas)",
+    "config": "configs/pagbank1.json",
+    "imagem": "images/pagbank1.png"
   }
 ]
